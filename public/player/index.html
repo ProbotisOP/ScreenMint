@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <title>ScreenMint Player</title>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="stylesheet" href="/player/styles.css">
+  </head>
+  <body>
+    <main id="stage" aria-live="off"></main>
+
+    <section id="pairing" class="overlay" hidden>
+      <div>
+        <p class="eyebrow">ScreenMint Player</p>
+        <h1 id="pairing-code">------</h1>
+        <p>Enter this code in the CMS to pair this screen.</p>
+      </div>
+    </section>
+
+    <section id="message" class="overlay quiet" hidden>
+      <div>
+        <p class="eyebrow">ScreenMint</p>
+        <h1 id="message-title">Waiting</h1>
+        <p id="message-body">This screen is ready.</p>
+      </div>
+    </section>
+
+    <script src="/player/app.js"></script>
+  </body>
+</html>

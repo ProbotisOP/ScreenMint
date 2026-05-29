@@ -1,0 +1,18 @@
+services:
+  screenmint:
+    build: .
+    container_name: screenmint
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      DB_PATH: /app/data/screenmint.db
+      JWT_SECRET: change-this-to-a-long-random-secret
+      ADMIN_EMAIL: admin@example.com
+      ADMIN_PASSWORD: change-me-now
+      COOKIE_SECURE: "false"
+      MAX_UPLOAD_MB: 250
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads

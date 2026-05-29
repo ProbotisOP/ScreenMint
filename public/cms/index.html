@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ScreenMint CMS</title>
+    <link rel="stylesheet" href="/cms/styles.css">
+  </head>
+  <body>
+    <main id="login-screen" class="login-shell" hidden>
+      <section class="login-panel">
+        <div>
+          <p class="eyebrow">ScreenMint</p>
+          <h1>Sign in</h1>
+          <p class="muted">Manage screens, playlists, schedules, and content from one small dashboard.</p>
+        </div>
+        <form id="login-form" class="stack">
+          <label>Email
+            <input name="email" type="email" autocomplete="username" required value="admin@screenmint.local">
+          </label>
+          <label>Password
+            <input name="password" type="password" autocomplete="current-password" required value="changeme123">
+          </label>
+          <button class="primary" type="submit">Log in</button>
+          <p id="login-error" class="error" role="alert"></p>
+        </form>
+      </section>
+    </main>
+
+    <main id="app-shell" class="app-shell" hidden>
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">SM</span>
+          <div>
+            <strong>ScreenMint</strong>
+            <small>Digital signage</small>
+          </div>
+        </div>
+        <nav id="nav" class="nav">
+          <button data-view="dashboard" class="active">Dashboard</button>
+          <button data-view="library">Content Library</button>
+          <button data-view="upload">Upload Content</button>
+          <button data-view="channels">Channels</button>
+          <button data-view="devices">Device Management</button>
+          <button data-view="scheduling">Scheduling</button>
+          <button data-view="settings">Settings</button>
+        </nav>
+        <button id="logout" class="ghost">Log out</button>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">CMS Dashboard</p>
+            <h1 id="view-title">Dashboard</h1>
+          </div>
+          <div class="status-pill">
+            <span id="socket-dot" class="dot"></span>
+            <span id="socket-status">Connecting</span>
+          </div>
+        </header>
+
+        <section id="toast" class="toast" hidden></section>
+
+        <section id="view-dashboard" class="view active"></section>
+        <section id="view-library" class="view"></section>
+        <section id="view-upload" class="view"></section>
+        <section id="view-channels" class="view"></section>
+        <section id="view-devices" class="view"></section>
+        <section id="view-scheduling" class="view"></section>
+        <section id="view-settings" class="view"></section>
+      </section>
+    </main>
+
+    <dialog id="preview-dialog">
+      <div class="dialog-head">
+        <strong id="preview-title">Preview</strong>
+        <button id="close-preview" class="icon-button" aria-label="Close">x</button>
+      </div>
+      <div id="preview-body" class="preview-body"></div>
+    </dialog>
+
+    <script src="/cms/app.js"></script>
+  </body>
+</html>

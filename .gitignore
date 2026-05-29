@@ -1,0 +1,10 @@
+node_modules/
+data/*.db
+data/*.db-*
+uploads/images/*
+uploads/videos/*
+uploads/html/*
+!uploads/images/.gitkeep
+!uploads/videos/.gitkeep
+!uploads/html/.gitkeep
+.env
